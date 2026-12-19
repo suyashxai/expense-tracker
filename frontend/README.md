@@ -56,9 +56,6 @@ Code0 helped me analyse my application and identify potential problems that I mi
 ## Project Structure
 
 ```text
-## Project Structure
-
-```text
 expense-tracker/
 │
 ├── backend/
@@ -81,11 +78,15 @@ expense-tracker/
 │   ├── package.json
 │   └── index.html
 │
+├── screenshots/
+│   ├── dashboard.webp
+│   ├── expense-list.webp
+│   └── edit-expense.webp
+│
 ├── .gitignore
 ├── package.json
 ├── package-lock.json
 └── README.md
-```
 ```
 
 ## Installation and Setup
