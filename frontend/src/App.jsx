@@ -1,6 +1,7 @@
 import { useEffect, useState } from "react";
 import "./App.css";
 
+const API_URL = import.meta.env.VITE_API_URL || "http://localhost:5000";
 function App() {
   const [expenses, setExpenses] = useState([]);
 
@@ -17,7 +18,7 @@ function App() {
 
   const fetchExpenses = async () => {
     try {
-      const response = await fetch("http://localhost:5000/expenses");
+      const response = await fetch(`${API_URL}/expenses`);
       const data = await response.json();
       setExpenses(data);
     } catch (error) {
@@ -46,8 +47,8 @@ if (Number(amount) <= 0 || !Number.isFinite(Number(amount))) {
       };
 
       const url = editingId
-        ? `http://localhost:5000/expenses/${editingId}`
-        : "http://localhost:5000/expenses";
+        ? `${API_URL}/expenses/${editingId}`
+        : `${API_URL}/expenses`;
 
       const response = await fetch(url, {
         method: editingId ? "PUT" : "POST",
@@ -82,7 +83,7 @@ if (Number(amount) <= 0 || !Number.isFinite(Number(amount))) {
 
     try {
       const response = await fetch(
-        `http://localhost:5000/expenses/${id}`,
+        `${API_URL}/expenses/${id}`,
         {
           method: "DELETE",
         }
