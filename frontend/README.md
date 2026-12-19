@@ -31,7 +31,6 @@ I used the Code0 VS Code extension to review and analyse my Expense Tracker appl
 
 Code0 helped me analyse my application and identify potential problems that I might have overlooked. It provided suggestions rather than directly modifying my source code. I reviewed its findings and used them to better understand code quality, security, reliability, and deployment requirements.
 
-
 ## Tech Stack
 
 ### Frontend
@@ -146,7 +145,6 @@ http://localhost:5173
 
 Open the frontend URL in your browser to use the application.
 
-
 ## API Endpoints
 
 The backend provides REST API endpoints to manage expenses.
@@ -181,20 +179,23 @@ Example JSON for adding an expense:
 ### Response Handling
 
 The API uses HTTP status codes to indicate success or failure, including:
+
 - `200` – Successful request
 - `201` – Expense created
 - `400` – Invalid request or validation error
 - `404` – Expense not found
 - `500` – Server error
 
-
 ## Application Screenshots
 
 ### Expense Tracker Dashboard
+
 ![Dashboard](screenshots/dashboard.webp)
 
 ### Expense List
+
 ![Expense List](screenshots/expense-list.webp)
 
 ### Edit Expense
+
 ![Edit Expense](screenshots/edit-expense.webp)
