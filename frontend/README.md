@@ -188,14 +188,16 @@ The API uses HTTP status codes to indicate success or failure, including:
 
 ## Application Screenshots
 
-### Expense Tracker Dashboard
 ## Application Screenshots
 
 ### Expense Tracker Dashboard
-![Dashboard](![Dashboard](screenshots/dashboard.jpeg))
+
+![Dashboard](screenshots/dashboard.jpeg)
 
 ### Expense List
+
 ![Expense List](screenshots/expense-list.png)
 
 ### Edit Expense
+
 ![Edit Expense](screenshots/edit-expense.png)
