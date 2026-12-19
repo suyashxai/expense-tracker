@@ -56,6 +56,9 @@ Code0 helped me analyse my application and identify potential problems that I mi
 ## Project Structure
 
 ```text
+## Project Structure
+
+```text
 expense-tracker/
 │
 ├── backend/
@@ -67,7 +70,6 @@ expense-tracker/
 │   │   └── Expense.js
 │   ├── routes/
 │   │   └── expenseRoutes.js
-│   ├── .env
 │   ├── .gitignore
 │   └── server.js
 │
@@ -79,7 +81,11 @@ expense-tracker/
 │   ├── package.json
 │   └── index.html
 │
+├── .gitignore
+├── package.json
+├── package-lock.json
 └── README.md
+```
 ```
 
 ## Installation and Setup
