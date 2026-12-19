@@ -189,13 +189,13 @@ The API uses HTTP status codes to indicate success or failure, including:
 ## Application Screenshots
 
 ### Expense Tracker Dashboard
+## Application Screenshots
 
-![Dashboard](screenshots/dashboard.webp)
+### Expense Tracker Dashboard
+![Dashboard](screenshots/dashboard.png)
 
 ### Expense List
-
-![Expense List](screenshots/expense-list.webp)
+![Expense List](screenshots/expense-list.png)
 
 ### Edit Expense
-
-![Edit Expense](screenshots/edit-expense.webp)
+![Edit Expense](screenshots/edit-expense.png)
