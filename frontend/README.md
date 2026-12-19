@@ -186,18 +186,14 @@ The API uses HTTP status codes to indicate success or failure, including:
 - `404` – Expense not found
 - `500` – Server error
 
-## Application Screenshots
 
 ## Application Screenshots
 
 ### Expense Tracker Dashboard
-
 ![Dashboard](screenshots/dashboard.jpeg)
 
 ### Expense List
-
-![Expense List](screenshots/expense-list.png)
+![Expense List](screenshots/expense-list.jpeg)
 
 ### Edit Expense
-
-![Edit Expense](screenshots/edit-expense.png)
+![Edit Expense](screenshots/edit-expense.jpeg)
