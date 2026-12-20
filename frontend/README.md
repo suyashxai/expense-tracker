@@ -1,3 +1,56 @@
+# MERN Expense Tracker
+
+A full-stack Expense Tracker application developed using the MERN stack. This application allows users to manage their daily expenses through a simple and user-friendly interface. Users can add, view, edit, and delete expenses while keeping track of their total spending.
+
+## Live Application
+
+**Frontend:** [Expense Tracker](https://expense-tracker-pi-taupe-39.vercel.app/)
+
+**Backend API:** https://expense-tracker-ci30.onrender.com
+
+**GitHub Repository:** [suyashxai/expense-tracker](https://github.com/suyashxai/expense-tracker)
+
+---
+
+## Features
+
+- Add new expenses with title, amount, category, and date.
+- View all recorded expenses.
+- Edit existing expense details.
+- Delete expenses.
+- Calculate total expenses.
+- Store expense records in a cloud database.
+- Responsive and user-friendly interface.
+- REST API integration between frontend and backend.
+
+## Tech Stack
+
+### Frontend
+- **React.js** – Building the user interface.
+- **Vite** – Frontend development and build tool.
+- **CSS** – Styling and responsive layout.
+
+### Backend
+- **Node.js** – JavaScript runtime environment.
+- **Express.js** – Creating backend REST APIs.
+
+### Database
+- **MongoDB Atlas** – Cloud-hosted database.
+- **Mongoose** – Managing MongoDB data and schemas.
+
+### Development Tools
+- Visual Studio Code – Code editor.
+- Code0 – AI-powered coding assistant.
+- Thunder Client – API testing.
+- Git and GitHub – Version control and project hosting.
+
+### Deployment Platforms
+- Vercel – Frontend deployment.
+- Render – Backend deployment.
+- MongoDB Atlas – Cloud database hosting.
+
+---
+
 ## Code0 AI Development Activities
 
 I used the Code0 VS Code extension to review and analyse my Expense Tracker application during development.
@@ -31,26 +84,7 @@ I used the Code0 VS Code extension to review and analyse my Expense Tracker appl
 
 Code0 helped me analyse my application and identify potential problems that I might have overlooked. It provided suggestions rather than directly modifying my source code. I reviewed its findings and used them to better understand code quality, security, reliability, and deployment requirements.
 
-## Tech Stack
-
-### Frontend
-- React.js – Building the user interface.
-- Vite – Frontend development and build tool.
-- CSS – Styling and responsive layout.
-
-### Backend
-- Node.js – JavaScript runtime.
-- Express.js – Creating REST APIs.
-
-### Database
-- MongoDB Atlas – Cloud database.
-- Mongoose – Managing MongoDB data and schemas.
-
-### Development Tools
-- Visual Studio Code – Code editor.
-- Code0 – AI-powered coding assistant.
-- Thunder Client – API testing.
-- Git and GitHub – Version control and project hosting.
+---
 
 ## Project Structure
 
@@ -78,9 +112,9 @@ expense-tracker/
 │   └── index.html
 │
 ├── screenshots/
-│   ├── dashboard.webp
-│   ├── expense-list.webp
-│   └── edit-expense.webp
+│   ├── dashboard.jpeg
+│   ├── expense-list.jpeg
+│   └── edit-expense.jpeg
 │
 ├── .gitignore
 ├── package.json
@@ -88,17 +122,22 @@ expense-tracker/
 └── README.md
 ```
 
+---
+
 ## Installation and Setup
 
 ### Prerequisites
+
 - Node.js and npm
 - MongoDB Atlas account
 - Git
+- Visual Studio Code
 
 ### 1. Clone the Repository
 
 ```bash
 git clone https://github.com/suyashxai/expense-tracker.git
+
 cd expense-tracker
 ```
 
@@ -113,7 +152,10 @@ Create a `.env` file inside the backend folder:
 
 ```env
 MONGO_URI=your_mongodb_connection_string
+PORT=5000
 ```
+
+Replace the MongoDB connection string with your own database connection string. Never commit your actual `.env` file to GitHub.
 
 Start the backend:
 
@@ -121,7 +163,7 @@ Start the backend:
 node server.js
 ```
 
-Backend runs at:
+Backend runs locally at:
 
 ```text
 http://localhost:5000
@@ -134,16 +176,29 @@ Open another terminal:
 ```bash
 cd frontend
 npm install
+```
+
+Create a `.env` file inside the frontend folder:
+
+```env
+VITE_API_URL=http://localhost:5000
+```
+
+Start the frontend:
+
+```bash
 npm run dev
 ```
 
-Frontend runs at:
+Frontend runs locally at:
 
 ```text
 http://localhost:5173
 ```
 
 Open the frontend URL in your browser to use the application.
+
+---
 
 ## API Endpoints
 
@@ -170,6 +225,7 @@ Example JSON for adding an expense:
 ```
 
 ### Available Categories
+
 - Food
 - Travel
 - Shopping
@@ -180,34 +236,61 @@ Example JSON for adding an expense:
 
 The API uses HTTP status codes to indicate success or failure, including:
 
-- `200` – Successful request
-- `201` – Expense created
-- `400` – Invalid request or validation error
-- `404` – Expense not found
-- `500` – Server error
+- `200` – Successful request.
+- `201` – Expense created.
+- `400` – Invalid request or validation error.
+- `404` – Expense not found.
+- `500` – Server error.
 
+---
 
 ## Application Screenshots
 
 ### Expense Tracker Dashboard
+
 ![Dashboard](screenshots/dashboard.jpeg)
 
 ### Expense List
+
 ![Expense List](screenshots/expense-list.jpeg)
 
 ### Edit Expense
+
 ![Edit Expense](screenshots/edit-expense.jpeg)
 
+---
 
-## Live Demo
+## Deployment
 
-The Expense Tracker application is deployed and accessible online.
+The application is deployed using cloud platforms.
+
+| Component | Platform | Status |
+|---|---|---|
+| Frontend | Vercel | Deployed |
+| Backend | Render | Deployed |
+| Database | MongoDB Atlas | Connected |
+
+### Live Demo
 
 **Live Application:** [Open Expense Tracker](https://expense-tracker-pi-taupe-39.vercel.app/)
 
-**GitHub Repository:** https://github.com/suyashxai/expense-tracker
+**Backend API:** https://expense-tracker-ci30.onrender.com
 
-### Deployment
-- Frontend: Vercel
-- Backend: Render
-- Database: MongoDB Atlas
+**GitHub Repository:** [View Source Code](https://github.com/suyashxai/expense-tracker)
+
+---
+
+## Future Improvements
+
+- Implement user authentication and authorization.
+- Improve frontend and backend validation.
+- Add better loading indicators and error messages.
+- Implement automated testing.
+- Add expense filtering and sorting.
+- Introduce monthly expense reports and visual analytics.
+
+---
+
+## Conclusion
+
+This project helped me understand full-stack web development using the MERN stack. I gained practical experience in building REST APIs, connecting frontend and backend applications, managing data with MongoDB Atlas, testing application functionality, and deploying a full-stack application using cloud platforms.
