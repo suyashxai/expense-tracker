@@ -197,3 +197,17 @@ The API uses HTTP status codes to indicate success or failure, including:
 
 ### Edit Expense
 ![Edit Expense](screenshots/edit-expense.jpeg)
+
+
+## Live Demo
+
+The Expense Tracker application is deployed and accessible online.
+
+**Live Application:** [Open Expense Tracker](https://expense-tracker-pi-taupe-39.vercel.app/)
+
+**GitHub Repository:** https://github.com/suyashxai/expense-tracker
+
+### Deployment
+- Frontend: Vercel
+- Backend: Render
+- Database: MongoDB Atlas
