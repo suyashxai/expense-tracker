@@ -280,7 +280,22 @@ The API uses HTTP status codes to indicate success or failure, including:
 
 ## Application Screenshots
 
-Screenshots of the application will be displayed here.
+## Application Screenshots
+
+### 1. Login Page
+![Login Page](screenshots/login%20page.jpeg)
+
+### 2. Sign Up Page
+![Sign Up Page](screenshots/sign%20up%20page.jpeg)
+
+### 3. Dashboard
+![Dashboard](screenshots/dashboard.jpeg)
+
+### 4. Add Expense
+![Add Expense](screenshots/add%20expense.jpeg)
+
+### 5. Edit Expense
+![Edit Expense](screenshots/edit%20expense.jpeg)
 
 ---
 
