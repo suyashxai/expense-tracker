@@ -8,16 +8,18 @@ const {
     deleteExpense
 } = require("../controllers/expenseController");
 
-// GET all expenses
-router.get("/", getExpenses);
+const protect = require("../middleware/authMiddleware");
 
-// ADD expense
-router.post("/", addExpense);
+// GET all expenses (login required)
+router.get("/", protect, getExpenses);
 
-// UPDATE expense
-router.put("/:id", updateExpense);
+// ADD expense (login required)
+router.post("/", protect, addExpense);
 
-// DELETE expense
-router.delete("/:id", deleteExpense);
+// UPDATE expense (login required)
+router.put("/:id", protect, updateExpense);
+
+// DELETE expense (login required)
+router.delete("/:id", protect, deleteExpense);
 
 module.exports = router;
