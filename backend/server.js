@@ -1,4 +1,3 @@
-// Load environment variables from backend/.env
 require("dotenv").config({
     path: require("path").join(__dirname, ".env")
 });
@@ -7,6 +6,7 @@ const express = require("express");
 const cors = require("cors");
 const connectDB = require("./config/db");
 
+// Import routes
 const expenseRoutes = require("./routes/expenseRoutes");
 const authRoutes = require("./routes/authRoutes");
 
@@ -24,8 +24,10 @@ app.get("/", (req, res) => {
     res.send("Expense Tracker API is running");
 });
 
-// API routes
+// Authentication routes
 app.use("/auth", authRoutes);
+
+// Expense routes
 app.use("/expenses", expenseRoutes);
 
 // Start server
