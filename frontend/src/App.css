@@ -429,3 +429,27 @@ button {
     margin-left: 6px;
   }
 }
+/* Password Show/Hide */
+
+.password-wrapper {
+  position: relative;
+  width: 100%;
+}
+
+.password-wrapper input {
+  padding-right: 65px;
+}
+
+.password-toggle {
+  position: absolute;
+  right: 12px;
+  top: 12px;
+  background: transparent;
+  color: #70583d;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.password-toggle:hover {
+  color: #463421;
+}

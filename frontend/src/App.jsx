@@ -16,6 +16,9 @@ function App() {
   const [authEmail, setAuthEmail] = useState("");
   const [authPassword, setAuthPassword] = useState("");
 
+  // Show or hide password
+  const [showPassword, setShowPassword] = useState(false);
+
   // Expense states
   const [expenses, setExpenses] = useState([]);
 
@@ -68,6 +71,7 @@ function App() {
       setAuthName("");
       setAuthEmail("");
       setAuthPassword("");
+      setShowPassword(false);
 
     } catch (error) {
       alert(error.message);
@@ -83,6 +87,7 @@ function App() {
     setUser(null);
     setExpenses([]);
     setShowForm(false);
+    setShowPassword(false);
   };
 
   // Fetch expenses
@@ -269,14 +274,25 @@ function App() {
               required
             />
 
-            <input
-              type="password"
-              placeholder="Password"
-              value={authPassword}
-              onChange={(e) => setAuthPassword(e.target.value)}
-              minLength="8"
-              required
-            />
+            {/* Password field with Show/Hide button */}
+            <div className="password-wrapper">
+              <input
+                type={showPassword ? "text" : "password"}
+                placeholder="Password"
+                value={authPassword}
+                onChange={(e) => setAuthPassword(e.target.value)}
+                minLength="8"
+                required
+              />
+
+              <button
+                type="button"
+                className="password-toggle"
+                onClick={() => setShowPassword(!showPassword)}
+              >
+                {showPassword ? "Hide" : "Show"}
+              </button>
+            </div>
 
             <button type="submit" className="primary-btn">
               {isSignup ? "Create Account" : "Login"}
@@ -292,7 +308,11 @@ function App() {
             <button
               type="button"
               className="text-btn"
-              onClick={() => setIsSignup(!isSignup)}
+              onClick={() => {
+                setIsSignup(!isSignup);
+                setShowPassword(false);
+                setAuthPassword("");
+              }}
             >
               {isSignup ? "Login" : "Sign Up"}
             </button>
