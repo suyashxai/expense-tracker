@@ -283,19 +283,19 @@ The API uses HTTP status codes to indicate success or failure, including:
 ## Application Screenshots
 
 ### 1. Login Page
-![Login Page](screenshots/login%20page.jpeg)
+![Login Page](screenshots/loginpage.jpeg)
 
 ### 2. Sign Up Page
-![Sign Up Page](screenshots/sign%20up%20page.jpeg)
+![Sign Up Page](screenshots/signpage.jpeg)
 
 ### 3. Dashboard
 ![Dashboard](screenshots/dashboard.jpeg)
 
 ### 4. Add Expense
-![Add Expense](screenshots/add%20expense.jpeg)
+![Add Expense](screenshots/addexpense.jpeg)
 
 ### 5. Edit Expense
-![Edit Expense](screenshots/edit%20expense.jpeg)
+![Edit Expense](screenshots/editexpense.jpeg)
 
 ---
 
