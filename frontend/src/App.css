@@ -352,6 +352,8 @@ button {
     white-space: nowrap;
     margin-bottom: 12px;
     text-align: center;
+    color: #29231d !important;
+    font-weight: 700;
 }
 
 .auth-card > p {
